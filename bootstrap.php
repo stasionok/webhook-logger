@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Webhook Logger
  * Description: Logs incoming webhooks (URL, headers, body, IP). Supports multiple URLs, filtering, and search in the admin area.
- * Version: 1.2.0
+ * Version: 1.0.0
  * Author: stasionok
  * Author URI: https://t.me/stasionok
  * Text Domain: webhook-logger

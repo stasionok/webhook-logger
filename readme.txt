@@ -2,7 +2,7 @@
 Contributors: stasionok
 Tags: webhook, logger, debug, api, logging
 Tested up to: 6.5
-Stable tag: 1.2.0
+Stable tag: 1.0.0
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -44,16 +44,6 @@ Logs are stored in a custom database table named `wp_webhook_logs` (the prefix m
 1. Admin interface with Settings and Logs tabs.
 
 == Changelog ==
-
-= 1.2.0 =
-* Restructured plugin architecture.
-* Added "Refresh" button for logs table.
-* Updated PHP requirement to 7.3+.
-* Improved code standards.
-
-= 1.1.0 =
-* Added support for multiple URLs.
-* Added filtering and search functionality.
 
 = 1.0.0 =
 * Initial release.
