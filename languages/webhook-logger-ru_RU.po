@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Webhook Logger\n"
+"POT-Creation-Date: 2026-04-08 11:16+0300\n"
+"PO-Revision-Date: 2026-04-08 11:18+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.0.2\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: webhook-logger.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#. Plugin Name of the plugin/theme
+#: views/requirements-error.php:7
+msgid "Webhook Logger"
+msgstr "Webhook Logger"
+
+#: views/requirements-error.php:7
+msgid ""
+"error: Your environment does not meet all of the system requirements listed "
+"below."
+msgstr ""
+"ошибка: Ваше окружение не соответствует всем перечисленным ниже системным "
+"требованиям."
+
+#: views/requirements-error.php:17
+msgid ""
+"If you need to upgrade your version of PHP you can ask your hosting company "
+"for assistance, and if you need help upgrading WordPress you can refer to the"
+msgstr ""
+"Если вам нужно обновить версию PHP, вы можете обратиться за помощью к своему "
+"хостинг-провайдеру, а если вам нужна помощь в обновлении WordPress, вы "
+"можете обратиться к"
+
+#. translators: 1: current php version, 2: required php version
+#: webhook-logger.php:36
+#, php-format
+msgid ""
+"Your server is running PHP version %1$s but this plugin requires at least "
+"PHP %2$s. Please run an upgrade."
+msgstr ""
+"На вашем сервере установлена ​​версия PHP %1$s, но для этого плагина требуется "
+"как минимум PHP %2$s. Пожалуйста, выполните обновление."
+
+#. translators: 1: current WP version, 2: required WP version
+#: webhook-logger.php:45
+#, php-format
+msgid ""
+"Your WordPress running version is %1$s but this plugin requires at least "
+"version %2$s. Please run an upgrade."
+msgstr ""
+"Ваша версия WordPress — %1$s, но для этого плагина требуется как минимум "
+"версия %2$s. Пожалуйста, выполните обновление."
+
+#. Description of the plugin/theme
+msgid ""
+"Logs incoming webhooks (URL, headers, body, IP). Supports multiple URLs, "
+"filtering, and search in the admin area."
+msgstr ""
+"Регистрирует входящие веб-хуки (URL, заголовки, тело запроса, IP). "
+"Поддерживает несколько URL-адресов, фильтрацию и поиск в административной "
+"панели."
+
+#. Author of the plugin/theme
+msgid "stasionok"
+msgstr "stasionok"
+
+#. Author URI of the plugin/theme
+msgid "https://t.me/stasionok"
+msgstr "https://t.me/stasionok"
