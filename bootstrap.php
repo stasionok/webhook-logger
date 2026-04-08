@@ -9,7 +9,7 @@
  * Domain Path: /languages
  * License: GPLv3
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
- * Requires at least: 5.0
+ * Requires at least: 6.2
  * Requires PHP: 7.3
  *
  * @package Webhook-Logger
@@ -18,7 +18,7 @@
 defined( 'ABSPATH' ) || exit;
 
 const WL_REQUIRED_PHP_VERSION = '7.3';
-const WL_REQUIRED_WP_VERSION  = '5.0';
+const WL_REQUIRED_WP_VERSION  = '6.2';
 
 /**
  * Checks if the system requirements are met.

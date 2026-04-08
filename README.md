@@ -35,7 +35,7 @@ Logs are stored in a custom database table named `wp_webhook_logs` (the prefix m
 
 ## Requirements
 * PHP 7.3 or higher.
-* WordPress 5.0 or higher.
+* WordPress 6.2 or higher.
 
 ## Changelog
 

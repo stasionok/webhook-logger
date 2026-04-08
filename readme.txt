@@ -1,12 +1,13 @@
 === Webhook Logger ===
 Contributors: stasionok
 Tags: webhook, logger, debug, api, logging
-Tested up to: 6.5
+Requires at least: 6.2
+Tested up to: 6.9
 Stable tag: 1.0.0
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-A WordPress plugin to log incoming webhooks (URL, headers, body, and IP). It supports multiple tracked URLs and provides a dedicated admin interface for viewing, filtering, and searching logs.
+Log incoming webhooks (URL, headers, body, IP). View, filter, and search in the WordPress admin without blocking other plugins.
 
 == Description ==
 
